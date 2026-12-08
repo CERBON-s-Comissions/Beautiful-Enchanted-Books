@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "veinminer_enchantment:item/enchanted_book/magnetic"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "call_of_yucutan:item/enchanted_book/toxic_blade"
+  }
+}
