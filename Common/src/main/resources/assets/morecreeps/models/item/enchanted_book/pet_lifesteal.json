@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "morecreeps:item/enchanted_book/pet_lifesteal"
+  }
+}
